@@ -61,5 +61,4 @@ Não há carrinho nem cadastro: a conversa é direta com o artista.
 ---
 
 <sub>© 2026 Luis Martins. Todas as obras e imagens são protegidas por direitos autorais e
-não podem ser reproduzidas sem autorização. Notas técnicas do site em
-[MANUTENCAO.md](MANUTENCAO.md).</sub>
+não podem ser reproduzidas sem autorização.</sub>
