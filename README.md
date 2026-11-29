@@ -1,102 +1,65 @@
-# Universiarte — universiarte.com.br
+<div align="center">
 
-Vitrine de vendas das obras de Luis Martins. É um site estático
-(HTML + CSS + um pouco de JS), sem framework nem build: dá para editar no Bloco de Notas
-ou no VS Code e publicar em qualquer hospedagem.
+# Universi**arte**
 
-Foi construída a partir da *Galeria Coletiva* (`Downloads\galeria-artistas`), mantendo o
-que ela tinha de bom: fontes no próprio site, imagens responsivas em WebP/JPEG e a parte
-de SEO (o que aparece no Google e no WhatsApp).
+### Obras originais de Luis Martins
 
-## Estrutura
+[**universiarte.com.br**](https://universiarte.com.br)
 
-```
-index.html                  home: destaque, acervo, o artista, como adquirir, contato
-obras/turno-da-noite/       página da obra + imagens otimizadas
-obras/_modelo/              molde para cadastrar uma obra nova (não é publicado)
-404.html                    página de "não encontrado"
-assets/css/style.css        todo o visual (cores no topo, em :root)
-assets/js/main.js           menu do celular, animações, zoom da obra, compartilhar
-assets/fonts/               Cinzel + Montserrat
-tools/otimizar-imagens.py   gera os tamanhos de imagem a partir de uma foto
-CNAME, robots.txt, sitemap.xml
-```
+<br>
 
-## Ver no computador
+<img src="obras/turno-da-noite/obra-1280.jpg" alt="Turno da Noite, de Luis Martins: trabalhadores curvados na linha de produção, sob a luz crua da fábrica, com a noite estrelada do outro lado do vidro" width="720">
 
-```
-py -m http.server 8080
-```
+<br>
+<br>
 
-Depois abra http://localhost:8080. Abrir o `index.html` direto com dois cliques também
-funciona, mas os links das obras (que terminam em `/`) só funcionam pelo servidor.
+*Turno da Noite*, 2026 · Obra nº 1
 
-## Cadastrar uma obra nova
+</div>
 
-1. **Imagens** — da pasta do site:
-   ```
-   py tools/otimizar-imagens.py "C:\caminho\da\FOTO.jpg" obras/nome-da-obra
-   ```
-   Isso cria `obra-480/800/1280` (.jpg e .webp) e o `og.jpg` (a imagem que aparece
-   quando alguém compartilha o link). Anote o `width`/`height` que o script mostra no
-   final. Use nomes de pasta em minúsculas, sem acento e com hífen.
+---
 
-2. **Página** — copie `obras/_modelo/index.html` para `obras/nome-da-obra/` e troque tudo
-   que estiver em MAIÚSCULAS. A situação da obra se troca na classe do selo:
-   `status-disponivel` (Disponível), `status-consulta` (Sob consulta), `status-vendida` (Vendida).
+## Turno da Noite
 
-3. **Home** — no `index.html`, copie o bloco `<a class="work-card" ...>` do Turno da Noite
-   e cole no lugar de um dos blocos `work-card is-soon` (as vagas "Próxima obra").
-   Troque o link, os caminhos das imagens, o nome, o selo, a linha de técnica e ano
-   (ex.: `Impasto e resina sobre MDF · 2026`) e o preço em `card-price` (ex.: `R$ 2.500`).
-   O selo "Obra nº 1" (`status-premiada`) é só do Turno da Noite; nas outras use
-   `status-disponivel` ou `status-vendida`. Nome do artista no site: **Luis Martins**.
+> A noite se faz arte do outro lado do vidro, enquanto os corpos se curvam,
+> incapazes de contemplar a própria liberdade.
 
-4. **Sitemap** — acrescente um bloco `<url>` da obra nova no `sitemap.xml`.
+A tela ecoa o silêncio de madrugadas inteiras engolidas pelo cansaço mecânico da linha de
+produção. A alma e o corpo se curvam sob a iluminação crua da fábrica, enquanto o infinito
+da noite, em sua beleza eterna e indiferente, assiste do outro lado do vidro ao desgaste
+silencioso de vidas presas ao ritmo repetitivo da sobrevivência.
 
-## Pendências: conferir antes de divulgar
+**Primeira obra, primeiro festival, primeira vitória.**
 
-- **Dimensões:** a linha está comentada na ficha; é só tirar o `<!-- -->` e preencher.
-- **Texto "O artista"** na home: revise e ajuste com a sua voz.
+|              |                                              |
+|--------------|----------------------------------------------|
+| Técnica      | Impasto                                      |
+| Suporte      | MDF 6 mm                                     |
+| Acabamento   | Resina epóxi                                 |
+| Composição   | Triangulação de Da Vinci                     |
+| Ano          | 2026                                         |
+| Reconhecimento | Campeã do VI Festival Cultura de Fronteira: 1º lugar na etapa local de Chapecó e campeã na etapa geral |
 
-## Preço do Turno da Noite (âncora)
+[Ver a obra no site →](https://universiarte.com.br/obras/turno-da-noite/)
 
-**R$ 50.000**, em 3 lugares marcados com o comentário `PREÇO:`: o `.price` em
-`obras/turno-da-noite/index.html` e, no `index.html`, a legenda do destaque e o
-`card-price` do acervo. Se mudar, mude nos 3. É o carro-chefe e serve de âncora para as
-obras novas (faixa de R$ 2.500 a R$ 3.500). Lembre: preço publicado vale como oferta.
+## O artista
 
-## Publicar (GitHub Pages, gratuito)
+A pintura de Luis Martins nasce do cotidiano de quem trabalha: as linhas de produção, os
+turnos que atravessam a madrugada e o que o cansaço repetitivo faz com o corpo e com o olhar.
 
-Repositório: https://github.com/lfmartins820/Universiarte (a pasta `.claude` fica de
-fora pelo `.gitignore`; o `_config.yml` impede que o README e a pasta `tools` sejam publicados).
+Cada obra é feita à mão e existe em um único exemplar. Novas obras estão em produção e
+chegam ao acervo em breve.
 
-1. Para atualizar o site depois de editar: `git add -A`, `git commit -m "o que mudou"`, `git push`.
-2. Em **Settings → Pages**: *Deploy from a branch*, branch `main`, pasta `/ (root)`.
-3. O arquivo `CNAME` já diz ao GitHub que o domínio é `universiarte.com.br`.
+## Adquirir ou expor
 
-## Apontar o domínio (Registro.br)
+As obras estão disponíveis para aquisição e para exposições coletivas ou individuais.
+Não há carrinho nem cadastro: a conversa é direta com o artista.
 
-No painel do Registro.br → domínio `universiarte.com.br` → **DNS** → editar zona:
+- **WhatsApp:** [(49) 99929-1886](https://wa.me/5549999291886)
+- **E-mail:** [lfmartins820@gmail.com](mailto:lfmartins820@gmail.com)
 
-| Tipo  | Nome  | Valor                      |
-|-------|-------|----------------------------|
-| A     | (vazio) | 185.199.108.153          |
-| A     | (vazio) | 185.199.109.153          |
-| A     | (vazio) | 185.199.110.153          |
-| A     | (vazio) | 185.199.111.153          |
-| CNAME | www   | lfmartins820.github.io     |
+---
 
-Depois, em **Settings → Pages**, confirme o domínio e marque **Enforce HTTPS** quando o
-certificado for emitido (pode levar até 24 h).
-
-Por fim, cadastre o site no [Google Search Console](https://search.google.com/search-console)
-e envie o `sitemap.xml`.
-
-## Por que o site é rápido (não desfaça sem querer)
-
-- Imagens com `srcset`/`sizes`: o celular baixa a versão de 800 px, não a de 1280.
-- WebP com JPEG de reserva, via `<picture>`.
-- `width`/`height` em toda imagem: evita que a página "pule" enquanto carrega.
-- O topo da página aparece por animação CSS, sem esperar o JavaScript.
-- Fontes servidas pelo próprio site, sem depender do Google Fonts.
+<sub>© 2026 Luis Martins. Todas as obras e imagens são protegidas por direitos autorais e
+não podem ser reproduzidas sem autorização. Notas técnicas do site em
+[MANUTENCAO.md](MANUTENCAO.md).</sub>

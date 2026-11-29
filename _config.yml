@@ -2,4 +2,5 @@
 # Pastas que começam com _ (como obras/_modelo) já ficam de fora automaticamente.
 exclude:
   - README.md
+  - MANUTENCAO.md
   - tools
