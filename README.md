@@ -37,6 +37,7 @@ silencioso de vidas presas ao ritmo repetitivo da sobrevivência.
 | Suporte      | MDF 6 mm                                     |
 | Acabamento   | Resina epóxi                                 |
 | Composição   | Triangulação de Da Vinci                     |
+| Dimensões    | 60 × 41 cm                                   |
 | Ano          | 2026                                         |
 | Reconhecimento | Campeã do VI Festival Cultura de Fronteira: 1º lugar na etapa local de Chapecó e campeã na etapa geral |
 
