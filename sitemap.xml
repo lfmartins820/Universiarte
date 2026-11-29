@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- A cada obra nova, acrescente um bloco <url> igual ao do Turno da Noite. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <url>
+    <loc>https://universiarte.com.br/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <image:image>
+      <image:loc>https://universiarte.com.br/obras/turno-da-noite/obra-1280.jpg</image:loc>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://universiarte.com.br/obras/turno-da-noite/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <image:image>
+      <image:loc>https://universiarte.com.br/obras/turno-da-noite/obra-1280.jpg</image:loc>
+    </image:image>
+  </url>
+
+</urlset>

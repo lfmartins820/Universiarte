@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /obras/_modelo/
+Disallow: /tools/
+
+Sitemap: https://universiarte.com.br/sitemap.xml

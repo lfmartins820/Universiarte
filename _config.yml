@@ -1,0 +1,5 @@
+# GitHub Pages: o site é HTML puro; isto só evita publicar arquivos de trabalho.
+# Pastas que começam com _ (como obras/_modelo) já ficam de fora automaticamente.
+exclude:
+  - README.md
+  - tools
